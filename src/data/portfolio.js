@@ -6,7 +6,7 @@ export const portfolioData = {
     location: 'Bandung, Jawa Barat', availability: 'Terbuka untuk peluang kerja',
     profileImage: '/images/profile/rio-web.jpg', avatar: '/images/profile/avatar.jpg', cv: '/files/cv.pdf',
     email: 'rioarales7@gmail.com', whatsapp: '6285691716325',            // WhatsApp: 62812xxxx (tanpa + atau spasi)
-    instagram: 'https://instagram.com/Rioarales', linkedin: '', github: 'https://github.com/rioarales7-web', // URL lengkap https://...
+    instagram: 'https://instagram.com/Rioarales', linkedin: 'https://www.linkedin.com/in/rio-arales-690660261/', github: 'https://github.com/rioarales7-web', // URL lengkap https://...
     intro: 'Saya membangun aplikasi web yang fungsional dan responsif, dengan bekal desain grafis untuk memperhatikan tampilan dan keterbacaan.',
     about: 'Junior Fullstack Developer yang tertarik membangun aplikasi web fungsional dan responsif, dari antarmuka hingga pengelolaan data.',
     designNote: 'Latar belakang Graphic Design menjadi nilai tambah dalam tipografi, layout, komunikasi visual, dan pertimbangan UI/UX.',
